@@ -60,3 +60,9 @@ pip install -r requirements.txt
 ```
 
 ### 5. Configure environment
+
+## API Documentation
+
+The API documentation is available through Swagger UI.
+
+![Task Manager API Swagger Documentation](screenshots/swagger-api.png)
